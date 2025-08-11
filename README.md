@@ -120,7 +120,7 @@ b. เขียนวิธีนำเข้าข้อมูลจากก�
 6.เมื่อรันเว็บจะได้หน้าตาแบบนี้
 
 	
-    <img width="1411" height="917" alt="สกรีนช็อต 2025-08-10 171012" src="https://github.com/user-attachments/assets/e03c0ac3-1480-4d34-8d06-8e4c81b202e4" />
+<img width="1411" height="917" alt="สกรีนช็อต 2025-08-10 171012" src="https://github.com/user-attachments/assets/e03c0ac3-1480-4d34-8d06-8e4c81b202e4" />
 
 
    c. เขียนวิธีการติดตั้งและเปิดใช้งาน superset
@@ -141,13 +141,13 @@ b. เขียนวิธีนำเข้าข้อมูลจากก�
      ไปที่หน้าเว็บของ superset หลังจากนั้นกด database แล้วกดเครื่องหมาย + แล้วเลือก connect database ตามภาพ
 
 	 
-    <img width="1919" height="973" alt="image" src="https://github.com/user-attachments/assets/41af733a-d7a7-4dfa-be59-b0a7127be5e0" />
+<img width="1919" height="973" alt="image" src="https://github.com/user-attachments/assets/41af733a-d7a7-4dfa-be59-b0a7127be5e0" />
 
 	
     หลังจากนั้นให้เลือก SQlite
 
 	
-    <img width="493" height="834" alt="image" src="https://github.com/user-attachments/assets/3e50bfda-8e74-4ed8-9f1c-1a77c1a49f57" />
+<img width="493" height="834" alt="image" src="https://github.com/user-attachments/assets/3e50bfda-8e74-4ed8-9f1c-1a77c1a49f57" />
 
 	
     ทำการใส่ลิงค์ database ของ clickhouse 
