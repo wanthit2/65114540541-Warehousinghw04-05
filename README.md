@@ -1,8 +1,8 @@
 # 65114540156-warehouseHw04-05 
 การบ้าน Hw04 และ Hw05 ครับ
-   a. เขียนวิธีการติดตั้งและเปิดใช้งาน clickhouse
+a. เขียนวิธีการติดตั้งและเปิดใช้งาน clickhouse
     ติดตั้ง ubuntu ผ่าน powershell หรือ cmd หลังจากนั้นก็เปิด ubuntu แล้วทำการ พิมพ์ clickhouse-client เพื่อใช้งาน
-   b. เขียนวิธีนำเข้าข้อมูลจากการบ้านที่ 4. (HW04)
+b. เขียนวิธีนำเข้าข้อมูลจากการบ้านที่ 4. (HW04)
    1.ทำการสร้าง database ก่อน 
     CREATE TABLE datasets.ontime
     (
@@ -19,9 +19,9 @@
     )
     ENGINE = MergeTree()
     ORDER BY (Year, FlightDate);
-     2.ทำการนำไฟล์เข้า clickhouse เริ่มจากพิมพ์ cp /mnt/c/Users/YourName/ontime_sample.csv ~/ หลังจากเสร็จแล้วก็พิมพ์
-     3.clickhouse-client --query="INSERT INTO datasets.ontime FORMAT CSV" < ontime_sample.csv
-     4. setting django 
+   2.ทำการนำไฟล์เข้า clickhouse เริ่มจากพิมพ์ cp /mnt/c/Users/YourName/ontime_sample.csv ~/ หลังจากเสร็จแล้วก็พิมพ์
+   3.clickhouse-client --query="INSERT INTO datasets.ontime FORMAT CSV" < ontime_sample.csv
+   4. setting django 
       DATABASES = {
         'default': 
             'ENGINE': 'django.db.backends.sqlite3',
