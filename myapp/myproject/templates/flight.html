@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flight Ontime Data</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flight Ontime Data</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Year</th>
+                <th>Quarter</th>
+                <th>Month</th>
+                <th>DayofMonth</th>
+                <th>DayOfWeek</th>
+                <th>FlightDate</th>
+                <th>AirlineID</th>
+                <th>OriginAirportID</th>
+                <th>DestAirportID</th>
+                <th>Distance</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in records %}
+            <tr>
+                <td>{{ row.Year }}</td>
+                <td>{{ row.Quarter }}</td>
+                <td>{{ row.Month }}</td>
+                <td>{{ row.DayofMonth }}</td>
+                <td>{{ row.DayOfWeek }}</td>
+                <td>{{ row.FlightDate }}</td>
+                <td>{{ row.AirlineID }}</td>
+                <td>{{ row.OriginAirportID }}</td>
+                <td>{{ row.DestAirportID }}</td>
+                <td>{{ row.Distance }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
